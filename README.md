@@ -2,7 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5865F2,50:7C3AED,100:C084FC&height=200&section=header&text=Poo&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=%E3%81%86%E3%82%80%E3%80%82&descAlignY=58&descSize=20&animation=fadeIn" width="100%" alt="Poo" />
 
-<img src="https://readme-typing-svg.demolab.com?font=M+PLUS+Rounded+1c&weight=700&size=22&duration=3200&pause=900&color=7C3AED&center=true&vCenter=true&width=560&lines=Discord+Bot+%E3%82%92%E3%81%A4%E3%81%8F%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99;%E8%87%AA%E5%88%86%E3%81%AE%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%AB%E6%AC%B2%E3%81%97%E3%81%84%E3%82%82%E3%81%AE%E3%82%92%E3%80%81%E8%87%AA%E5%88%86%E3%81%A7;Python+%2F+TypeScript+%2F+Kotlin" alt="つくっているもの" />
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="38" alt="" />
+
+<img src="https://readme-typing-svg.demolab.com?font=M+PLUS+Rounded+1c&weight=700&size=22&duration=3200&pause=900&color=7C3AED&center=true&vCenter=true&width=600&lines=%E6%AC%B2%E3%81%97%E3%81%84%E3%82%82%E3%81%AE%E3%82%92%E3%80%81%E8%87%AA%E5%88%86%E3%81%A7%E3%81%A4%E3%81%8F%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99;Python+%2F+TypeScript+%2F+Kotlin;%E3%81%86%E3%82%80%E3%80%82" alt="" />
 
 <br>
 
@@ -15,27 +17,13 @@
 
 <br>
 
-## つくっているもの
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f6e0_fe0f/512.gif" width="26" alt="" /> つくっているもの
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 📞 通話お知らせくん v2
-
-Discordのボイスチャンネルの通話を、始まりから終わりまで通知して集計するBot。
-参加者・通話時間・最大同時接続・チャンネルごとの稼働時間が出る。
-
-**Discord 認証済みアプリ** ✓
-
-`Python` `discord.py` `Components V2`
-
-[規約とポリシー →](https://policy.poo123.com/call-notify/)
-
-</td>
-<td width="50%" valign="top">
-
-### 📶 speedtest-history
+### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4f6/512.png" width="22" alt="" /> speedtest-history
 
 Ookla Speedtest の結果を取り込んで、キャリア・地図・統計で検索できる
 Androidアプリ。
@@ -45,11 +33,9 @@ Androidアプリ。
 [リポジトリ →](https://github.com/poo0123/speedtest-history)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
-### 🌐 portfolio
+### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f310/512.png" width="22" alt="" /> portfolio
 
 **Pooのくそさいと**。自己紹介とリンク置き場。
 
@@ -58,22 +44,12 @@ Androidアプリ。
 [poo123.com →](https://poo123.com/)
 
 </td>
-<td width="50%" valign="top">
-
-### 🤖 ほか、サーバーで動いているBotたち
-
-翻訳して流すやつ、文字を画像にするやつ、リアクションから抽選するやつ、
-ステータスを切り替えるやつ。だいたい自分が欲しくなって作ったもの。
-
-`Python` `Cloudflare Workers`
-
-</td>
 </tr>
 </table>
 
 <br>
 
-## つかっているもの
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f9f0/512.png" width="26" alt="" /> つかっているもの
 
 <div align="center">
 
@@ -83,7 +59,7 @@ Androidアプリ。
 
 <br>
 
-## うごき
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ca/512.gif" width="26" alt="" /> うごき
 
 <div align="center">
 
@@ -95,6 +71,8 @@ Androidアプリ。
 <br>
 
 <div align="center">
+
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="26" alt="" />
 
 <sub>うむ。</sub>
 
